@@ -1,0 +1,93 @@
+/* Reset e Fundo */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('fundo-tipo3.png');
+    background-attachment: scroll;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #008080; /* Cor de segurança*/
+}
+
+/* Centralização do Conteúdo */
+.container-pai {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* A "Janela" do Site */
+.container-filho {
+    background-color: #FFFDD0;
+    padding: 20px;
+    border: 4px outset #ffffff; /* Bordas 3D saltadas */
+    width: 80vw;
+    max-width: 900px;
+    box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.4);
+}
+
+/* Título */
+h1 {
+    font-family: "Tahoma", sans-serif;
+    font-size: 2rem;
+    padding: 10px;
+    text-align: center;
+    color: #000080; /* Azul Marinho Clássico */
+    margin-top: 0;
+    border-bottom: 2px groove #eee;
+}
+
+/* Layout Estilo Jornal */
+.conteudo-jornal {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 3px inset #808080; /* Bordas "para dentro" */
+    overflow: hidden; /* Limpa o float internamente */
+}
+
+.foto-box {
+    float: left; /* O texto circular */
+    width: 320px;
+    margin-right: 25px;
+    margin-bottom: 15px;
+}
+
+#p-jonny {
+    width: 100%;
+    height: auto;
+    border: 2px solid #000;
+    background-color: #87CEEB;
+}
+
+.legenda {
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    text-align: center;
+    margin-top: 5px;
+    color: #333;
+}
+
+/* Texto do Artigo */
+.texto-artigo p {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    text-align: justify; /* Alinhamento quadrado nas laterais */
+    margin-bottom: 15px;
+    color: #000;
+}
+
+a {
+    color: #0000FF;
+}
+
+a:visited {
+    color: #800080;
+}
